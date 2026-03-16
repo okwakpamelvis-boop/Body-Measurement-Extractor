@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+opencv-python-headless
+mediapipe==0.10.14
+numpy
+pydantic
+Pillow
+jinja2
